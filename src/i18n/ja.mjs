@@ -143,7 +143,7 @@ export default {
   hl_cdns: "各 CDN の拠点", hl_pops: "よく使われる Cloudflare 拠点", hl_n: "{n} 拠点", hl_read: "拠点がわかる", hl_timed: "遅延のみ",
 
   pop_title: "{cdn} {city}（{code}）拠点：場所と遅延 · CDN レーダー",
-  pop_desc: "{country}にある {cdn} の {city} 拠点（{code}）。場所と近くの拠点を確認でき、あなたがここにつながっているかも測れます。",
+  pop_desc: "{country}にある {cdn} の {city} 拠点（{code}）。ブラウザからここまでの往復遅延を測り、つながっているのがこの拠点か、近くにどの拠点があるかを確かめられます。",
   pop_kw: "{cdn} {code}, {cdn} {city}, {cdn} {country}, {code} データセンター, {cdn} {city} 遅延",
   pop_h1: "{cdn} {city}（{code}）",
   pop_intro: "{cdn} の {n} 拠点のひとつです。下のテストで、あなたの回線がここにつながっているかがわかります。",

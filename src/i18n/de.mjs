@@ -143,7 +143,7 @@ export default {
   hl_cdns: "Standorte jedes CDN", hl_pops: "Meistgenutzte Cloudflare-Standorte", hl_n: "{n} Standorte", hl_read: "Standort lesbar", hl_timed: "nur Latenz",
 
   pop_title: "{cdn}-Rechenzentrum {city} ({code}): Lage und Latenz · CDN-Radar",
-  pop_desc: "Der {cdn}-Standort {city} ({code}) in {country}: wo er liegt, welche Standorte in der Nähe sind, und ein Test, ob er dich bedient.",
+  pop_desc: "Der {cdn}-Standort {city} ({code}) in {country}: miss die Latenz in deinem Browser, prüfe, ob dieser Standort dich bedient, und sieh die Standorte in der Nähe.",
   pop_kw: "{cdn} {code}, {cdn} {city}, {cdn} {country}, Rechenzentrum {code}, {cdn} {city} Latenz",
   pop_h1: "{cdn} {city} ({code})",
   pop_intro: "Einer von {n} {cdn}-Standorten. Der Test unten zeigt, ob dein Netz bei diesem landet.",

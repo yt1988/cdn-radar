@@ -143,7 +143,7 @@ export default {
   hl_cdns: "Data centers de cada CDN", hl_pops: "Data centers da Cloudflare mais usados", hl_n: "{n} data centers", hl_read: "data center visível", hl_timed: "só latência",
 
   pop_title: "Data center da {cdn} em {city} ({code}): localização e latência · Radar CDN",
-  pop_desc: "O data center da {cdn} em {city} ({code}), {country}: onde fica, quais data centers estão perto e um teste para ver se é ele que atende você.",
+  pop_desc: "O data center da {cdn} em {city} ({code}), {country}: meça a ida e volta no seu navegador, veja se é ele que atende você e confira os data centers próximos.",
   pop_kw: "{cdn} {code}, {cdn} {city}, {cdn} {country}, data center {code}, latência {cdn} {city}",
   pop_h1: "{cdn} {city} ({code})",
   pop_intro: "Um dos {n} data centers da {cdn}. O teste abaixo mostra se é a ele que a sua rede se conecta.",

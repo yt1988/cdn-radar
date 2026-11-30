@@ -143,7 +143,7 @@ export default {
   hl_cdns: "CDN별 데이터센터", hl_pops: "많이 쓰이는 Cloudflare 데이터센터", hl_n: "{n}곳", hl_read: "데이터센터 확인 가능", hl_timed: "지연 시간만",
 
   pop_title: "{cdn} {city}({code}) 데이터센터: 위치와 지연 시간 · CDN 레이더",
-  pop_desc: "{country}에 있는 {cdn}의 {city} 데이터센터({code}). 위치와 주변 데이터센터를 확인하고, 내가 여기에 연결되는지도 측정해 보세요.",
+  pop_desc: "{country}에 있는 {cdn}의 {city} 데이터센터({code}). 브라우저에서 여기까지의 왕복 지연을 재고, 내가 이 데이터센터에 연결되는지와 주변 데이터센터를 확인해요.",
   pop_kw: "{cdn} {code}, {cdn} {city}, {cdn} {country}, {code} 데이터 센터, {cdn} {city} 지연 시간",
   pop_h1: "{cdn} {city}({code})",
   pop_intro: "{cdn}의 데이터센터 {n}곳 중 하나예요. 아래 측정으로 내 네트워크가 여기에 연결되는지 알 수 있어요.",

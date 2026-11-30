@@ -145,7 +145,7 @@ export default {
 
   // a location's page: /<cdn>/<code>/
   pop_title: "{cdn} {city} ({code}) data center: location and latency · CDN Radar",
-  pop_desc: "{cdn}'s {city} data center ({code}) in {country}: where it is, which data centers are nearby, and a test of whether it's the one that serves you.",
+  pop_desc: "{cdn}'s {city} data center ({code}) in {country}: the round trip your browser measures to it, whether it is the one serving you, and the nearby locations.",
   pop_kw: "{cdn} {code}, {cdn} {city}, {cdn} {country}, {code} data center, {cdn} {city} latency",
   pop_h1: "{cdn} {city} ({code})",
   pop_intro: "One of {cdn}'s {n} data centers. The test below shows whether it's the one your network connects to.",
